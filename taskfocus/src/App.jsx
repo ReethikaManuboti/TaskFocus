@@ -29,7 +29,7 @@ function App(){
       <p> Our friendly TaskManager</p>
       <Taskform addTask = {addTask}/>
       <TaskList tasks = {tasks} updateTask = {updateTask} deleteTask = {deleteTask}/>
-      <Progresstracker tasks/>
+      <Progresstracker tasks = {tasks}/>
       <button>Clear all tasks</button>
     </div>
   )
